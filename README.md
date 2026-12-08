@@ -33,16 +33,13 @@ Atualmente, estou desenvolvendo minhas competências técnicas por meio de proje
 - Redes de computadores
 - Interface Humano-Computador (IHC)
 
-## 📂 Projetos acadêmicos
-
-| Projeto | Área |
-| --- | --- |
-| Corsa Racing | Desenvolvimento de jogos em Python |
-| Sistema de controle de estoque | Engenharia de Software |
-| Locadora de veículos | Banco de dados e SQL |
-| Rede de hotéis | Modelagem de banco de dados |
-| Engenharia de requisitos | Análise e documentação de sistemas |
-
+| Projeto | Tecnologias e conhecimentos | Status |
+| --- | --- | --- |
+| [Corsa Racing 2.0](https://github.com/charlesmorgadoeng-hub/corsa-racing) | Python e Pygame | Publicado |
+| Sistema de controle de estoque | Engenharia de Software e Kanban | Em organização |
+| Locadora de veículos | SQL e MySQL | Em organização |
+| Rede de hotéis | Modelagem de banco de dados | Em organização |
+| Engenharia de requisitos | Análise e documentação de sistemas | Em organização |
 *Portfólio em construção. Os projetos serão publicados gradualmente.*
 
 ## 🎯 Objetivos profissionais

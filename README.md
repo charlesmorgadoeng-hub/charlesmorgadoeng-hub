@@ -33,6 +33,8 @@ Atualmente, estou desenvolvendo minhas competências técnicas por meio de proje
 - Redes de computadores
 - Interface Humano-Computador (IHC)
 
+## 📂 Projetos acadêmicos
+
 | Projeto | Tecnologias e conhecimentos | Status |
 | --- | --- | --- |
 | [Corsa Racing 2.0](https://github.com/charlesmorgadoeng-hub/corsa-racing) | Python e Pygame | Publicado |
@@ -40,6 +42,7 @@ Atualmente, estou desenvolvendo minhas competências técnicas por meio de proje
 | Locadora de veículos | SQL e MySQL | Em organização |
 | Rede de hotéis | Modelagem de banco de dados | Em organização |
 | Engenharia de requisitos | Análise e documentação de sistemas | Em organização |
+
 *Portfólio em construção. Os projetos serão publicados gradualmente.*
 
 ## 🎯 Objetivos profissionais
